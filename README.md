@@ -4,6 +4,13 @@
   <br />
   <br />
 
+  <a href="https://naaman-007.github.io/street-rush/">
+    <img src="https://img.shields.io/badge/%E2%96%B6_PLAY_LIVE_NOW-d9483b?style=for-the-badge" alt="Play Street Rush Live" height="36" />
+  </a>
+
+  <br />
+  <br />
+
   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/Vanilla_JS_DOM-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -15,6 +22,7 @@
   </p>
 
   <p>
+    <a href="https://naaman-007.github.io/street-rush/"><strong>Live Demo</strong></a> •
     <a href="#-quick-start">Quick Start</a> •
     <a href="#-how-to-play--controls">Controls</a> •
     <a href="#-scoreboard--crowd-hype">Scoring</a> •
