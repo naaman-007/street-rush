@@ -109,5 +109,5 @@ street-rush/
 <img src="./assets/road-divider.svg" alt="Animated Road Divider" width="100%" />
 
 <div align="center">
-  <sub>Built with pure HTML, CSS, JavaScript DOM & Python by <strong>nXman</strong></sub>
+  <sub>Built with pure HTML, CSS, JavaScript DOM & Python by <strong>naman soni</strong></sub>
 </div>
