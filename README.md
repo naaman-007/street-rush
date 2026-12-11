@@ -75,6 +75,15 @@
 
 ## 🚀 Quick Start
 
+**Play instantly in your browser (Laptop & Mobile):** [https://naaman-007.github.io/street-rush/](https://naaman-007.github.io/street-rush/)
+
+Or run locally with Python 3 (zero `pip install` needed):
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/naaman-007/street-rush.git](https://github.com/naaman-007/street-rush.git)
+cd street-rush
+
 No packages or `pip install` needed — only standard **Python 3**.
 
 ### 1. Clone the Repository
