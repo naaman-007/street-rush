@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44">
+  <defs>
+    <clipPath id="stripClip">
+      <rect x="4" y="4" width="892" height="36" rx="10"/>
+    </clipPath>
+    <style>
+      .cruise { animation: cruiseRight 5.5s linear infinite; }
+      .laneMove { animation: moveLeft 1.2s linear infinite; }
+      @keyframes cruiseRight {
+        0% { transform: translateX(-70px); }
+        100% { transform: translateX(940px); }
+      }
+      @keyframes moveLeft {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-48px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stripClip)">
+    <rect x="4" y="4" width="892" height="36" fill="#353331"/>
+    <!-- Top & Bottom Kerb Stripes -->
+    <rect x="4" y="4" width="892" height="5" fill="#d9483b"/>
+    <rect x="4" y="35" width="892" height="5" fill="#d9483b"/>
+    <!-- Animated Center Dashes -->
+    <g class="laneMove">
+      <line x1="0" y1="22" x2="960" y2="22" stroke="#f4c430" stroke-width="3.5" stroke-dasharray="22 26"/>
+    </g>
+    <!-- Mini Horizontal Sunset GT -->
+    <g class="cruise">
+      <g transform="translate(0, 12)">
+        <rect x="0" y="0" width="44" height="20" rx="6" fill="#d9483b" stroke="#1e1b18" stroke-width="2"/>
+        <rect x="2" y="8" width="40" height="4" fill="#fffaf0" opacity="0.88"/>
+        <rect x="24" y="3" width="10" height="14" rx="2" fill="#2b3540" stroke="#1e1b18" stroke-width="1.2"/>
+        <rect x="40" y="3" width="3" height="5" fill="#fff6cc"/>
+        <rect x="40" y="12" width="3" height="5" fill="#fff6cc"/>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="892" height="36" rx="10" fill="none" stroke="#1e1b18" stroke-width="2.5"/>
+</svg>

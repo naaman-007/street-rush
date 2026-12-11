@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190">
+  <defs>
+    <style>
+      .hd { font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif; font-weight: 900; fill: #1e1b18; }
+      .sm { font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif; font-weight: 800; fill: #6b6156; }
+      .rev-1 { animation: rev 1.4s ease-in-out infinite; }
+      .rev-2 { animation: rev 1.4s ease-in-out 0.35s infinite; }
+      .rev-3 { animation: rev 1.4s ease-in-out 0.7s infinite; }
+      @keyframes rev {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1: SUNSET GT -->
+  <g transform="translate(18, 16)">
+    <rect x="5" y="5" width="272" height="156" rx="16" fill="#1e1b18"/>
+    <rect x="0" y="0" width="272" height="156" rx="16" fill="#fffaf0" stroke="#1e1b18" stroke-width="3"/>
+    <rect x="16" y="16" width="86" height="124" rx="12" fill="#353331" stroke="#1e1b18" stroke-width="2"/>
+    <line x1="59" y1="22" x2="59" y2="134" stroke="#f4c430" stroke-width="3" stroke-dasharray="12 12" opacity="0.6"/>
+    <g class="rev-1">
+      <g transform="translate(59, 44)">
+        <rect x="-20" y="0" width="40" height="72" rx="10" fill="#d9483b" stroke="#1e1b18" stroke-width="2.5"/>
+        <rect x="-3.5" y="2" width="7" height="68" fill="#fffaf0" opacity="0.88"/>
+        <rect x="-14" y="14" width="28" height="15" rx="3" fill="#2b3540" stroke="#1e1b18" stroke-width="1.8"/>
+        <rect x="-11" y="33" width="22" height="18" rx="3" fill="#ffffff" opacity="0.22"/>
+      </g>
+    </g>
+    <text x="118" y="48" font-size="18" class="hd">SUNSET GT</text>
+    <text x="118" y="70" font-size="12" class="sm">Default Rally Racer</text>
+    <rect x="118" y="94" width="108" height="30" rx="8" fill="#e6a817" stroke="#1e1b18" stroke-width="2"/>
+    <text x="172" y="114" text-anchor="middle" font-size="12" class="hd">FREE • STARTER</text>
+  </g>
+
+  <!-- Card 2: MINT TURBO -->
+  <g transform="translate(314, 16)">
+    <rect x="5" y="5" width="272" height="156" rx="16" fill="#1e1b18"/>
+    <rect x="0" y="0" width="272" height="156" rx="16" fill="#fffaf0" stroke="#1e1b18" stroke-width="3"/>
+    <rect x="16" y="16" width="86" height="124" rx="12" fill="#353331" stroke="#1e1b18" stroke-width="2"/>
+    <line x1="59" y1="22" x2="59" y2="134" stroke="#f4c430" stroke-width="3" stroke-dasharray="12 12" opacity="0.6"/>
+    <g class="rev-2">
+      <g transform="translate(59, 44)">
+        <rect x="-20" y="0" width="40" height="72" rx="10" fill="#2a7f62" stroke="#1e1b18" stroke-width="2.5"/>
+        <rect x="-3.5" y="2" width="7" height="68" fill="#fffaf0" opacity="0.88"/>
+        <rect x="-14" y="14" width="28" height="15" rx="3" fill="#2b3540" stroke="#1e1b18" stroke-width="1.8"/>
+        <rect x="-11" y="33" width="22" height="18" rx="3" fill="#ffffff" opacity="0.22"/>
+      </g>
+    </g>
+    <text x="118" y="48" font-size="18" class="hd">MINT TURBO</text>
+    <text x="118" y="70" font-size="12" class="sm">Street Tuner Edition</text>
+    <rect x="118" y="94" width="108" height="30" rx="8" fill="#f3e8d2" stroke="#1e1b18" stroke-width="2"/>
+    <text x="172" y="114" text-anchor="middle" font-size="12" class="hd">UNLOCK: 20 COINS</text>
+  </g>
+
+  <!-- Card 3: GOLD APEX -->
+  <g transform="translate(610, 16)">
+    <rect x="5" y="5" width="272" height="156" rx="16" fill="#1e1b18"/>
+    <rect x="0" y="0" width="272" height="156" rx="16" fill="#fffaf0" stroke="#1e1b18" stroke-width="3"/>
+    <rect x="16" y="16" width="86" height="124" rx="12" fill="#353331" stroke="#1e1b18" stroke-width="2"/>
+    <line x1="59" y1="22" x2="59" y2="134" stroke="#f4c430" stroke-width="3" stroke-dasharray="12 12" opacity="0.6"/>
+    <g class="rev-3">
+      <g transform="translate(59, 44)">
+        <rect x="-20" y="0" width="40" height="72" rx="10" fill="#e6a817" stroke="#1e1b18" stroke-width="2.5"/>
+        <rect x="-3.5" y="2" width="7" height="68" fill="#fffaf0" opacity="0.88"/>
+        <rect x="-14" y="14" width="28" height="15" rx="3" fill="#2b3540" stroke="#1e1b18" stroke-width="1.8"/>
+        <rect x="-11" y="33" width="22" height="18" rx="3" fill="#ffffff" opacity="0.22"/>
+      </g>
+    </g>
+    <text x="118" y="48" font-size="18" class="hd">GOLD APEX</text>
+    <text x="118" y="70" font-size="12" class="sm">Champion Crown Ride</text>
+    <rect x="118" y="94" width="108" height="30" rx="8" fill="#f3e8d2" stroke="#1e1b18" stroke-width="2"/>
+    <text x="172" y="114" text-anchor="middle" font-size="12" class="hd">UNLOCK: 50 COINS</text>
+  </g>
+</svg>

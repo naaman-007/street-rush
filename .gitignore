@@ -1,0 +1,12 @@
+# Auto-generated local player save file
+save.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

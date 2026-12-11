@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>STREET RUSH // Golden Hour Rally</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-wrap">
+    <!-- Top Header & Scoreboard HUD -->
+    <header class="top-bar">
+      <div class="brand-row">
+        <div class="brand-badge">
+          <span class="checkered-dot"></span>
+          <span class="brand-name">STREET RUSH</span>
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn" id="btn-sound" aria-label="Toggle Sound" title="Toggle Sound">🔊</button>
+          <button class="icon-btn info-btn" id="btn-info" aria-label="Game Info & Scoring" title="How to Play & Scoreboard">i</button>
+        </div>
+      </div>
+
+      <div class="hud-grid">
+        <div class="hud-card">
+          <span class="hud-label">SCORE</span>
+          <strong class="hud-val" id="score">0</strong>
+        </div>
+        <div class="hud-card">
+          <span class="hud-label">BEST</span>
+          <strong class="hud-val" id="best-score">0</strong>
+        </div>
+        <div class="hud-card">
+          <span class="hud-label">COINS</span>
+          <strong class="hud-val coin-val" id="coins">0</strong>
+        </div>
+        <div class="hud-card">
+          <span class="hud-label">SPEED</span>
+          <strong class="hud-val" id="speed">60</strong>
+        </div>
+      </div>
+
+      <!-- Crowd Hype Meter -->
+      <div class="hype-strip">
+        <span class="hype-title">CROWD HYPE</span>
+        <div class="hype-track">
+          <div class="hype-fill" id="hype-fill"></div>
+        </div>
+        <span class="hype-tag" id="hype-status">WARM UP</span>
+      </div>
+    </header>
+
+    <!-- Main Road & Sidewalk Crowd Stage -->
+    <section class="stage" id="stage" aria-label="Race Track">
+      <!-- Left Crowd Sidewalk -->
+      <div class="sidewalk left-sidewalk">
+        <div class="crowd-strip" id="crowd-left"></div>
+        <div class="kerb" id="kerb-left"></div>
+      </div>
+
+      <!-- 3-Lane Asphalt Road -->
+      <div class="road" id="road">
+        <div class="lane-dash lane-1" id="lane-1"></div>
+        <div class="lane-dash lane-2" id="lane-2"></div>
+
+        <!-- Dynamic Traffic & Coin Layer -->
+        <div class="entity-layer" id="entity-layer"></div>
+
+        <!-- Floating Score Popups -->
+        <div class="popup-layer" id="popup-layer"></div>
+
+        <!-- Player Car -->
+        <div class="car player-car car-rally" id="player-car">
+          <div class="racing-stripe"></div>
+          <div class="headlight left"></div>
+          <div class="headlight right"></div>
+          <div class="windshield"></div>
+          <div class="roof"></div>
+          <div class="rear-glass"></div>
+          <div class="taillight left"></div>
+          <div class="taillight right"></div>
+        </div>
+      </div>
+
+      <!-- Right Crowd Sidewalk -->
+      <div class="sidewalk right-sidewalk">
+        <div class="kerb" id="kerb-right"></div>
+        <div class="crowd-strip" id="crowd-right"></div>
+      </div>
+
+      <!-- Start / Crash Overlay -->
+      <div class="overlay" id="overlay">
+        <div class="paper-card">
+          <span class="pill-tag" id="overlay-tag">GOLDEN HOUR RALLY</span>
+          <h1 id="overlay-title">STREET RUSH</h1>
+          <p class="card-desc" id="overlay-desc">
+            Weave through city traffic, collect gold coins, and pull close overtakes to make the roadside crowd go wild.
+          </p>
+
+          <div class="garage-box">
+            <span class="garage-heading">GARAGE // PICK YOUR RIDE</span>
+            <div class="garage-grid">
+              <button class="car-opt active" data-car="rally" data-cost="0">
+                <span class="paint-chip rally"></span>
+                <span class="car-name">SUNSET GT</span>
+                <small>FREE</small>
+              </button>
+              <button class="car-opt" data-car="teal" data-cost="20">
+                <span class="paint-chip teal"></span>
+                <span class="car-name">MINT TURBO</span>
+                <small>20 COINS</small>
+              </button>
+              <button class="car-opt" data-car="mustard" data-cost="50">
+                <span class="paint-chip mustard"></span>
+                <span class="car-name">GOLD APEX</span>
+                <small>50 COINS</small>
+              </button>
+            </div>
+          </div>
+
+          <button class="primary-btn" id="start-btn">START RACE</button>
+          <p class="controls-tip">Laptop: Arrow Keys / A &amp; D &bull; Mobile: Swipe or Tap Buttons</p>
+        </div>
+      </div>
+
+      <!-- Pause Indicator (Shown briefly if needed) -->
+      <div class="pause-pill hidden" id="pause-pill">RACE PAUSED</div>
+    </section>
+
+    <!-- Tactile Controls Bar (Great for Mobile & Mouse) -->
+    <footer class="controls-bar">
+      <button class="steer-btn" id="btn-left" aria-label="Steer Left">◀ LEFT</button>
+      <button class="steer-btn" id="btn-right" aria-label="Steer Right">RIGHT ▶</button>
+    </footer>
+  </main>
+
+  <!-- Info ("i") Modal -->
+  <div class="modal-backdrop hidden" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-title">
+    <div class="paper-card info-card">
+      <div class="modal-head">
+        <span class="pill-tag">DRIVER BRIEFING</span>
+        <button class="close-btn" id="btn-close-info" aria-label="Close Info">✕</button>
+      </div>
+
+      <h2 id="info-title">HOW TO PLAY &amp; SCORING</h2>
+
+      <div class="info-section">
+        <h3>1. CONTROLS</h3>
+        <ul>
+          <li><strong>Laptop:</strong> Press <strong>← / →</strong> or <strong>A / D</strong> to switch lanes. Press <strong>Enter</strong> to start.</li>
+          <li><strong>Mobile:</strong> <strong>Swipe left/right</strong> anywhere on the road, or tap the <strong>LEFT / RIGHT</strong> buttons below.</li>
+          <li><strong>Goal:</strong> Stay on the asphalt and avoid crashing into oncoming traffic cars.</li>
+        </ul>
+      </div>
+
+      <div class="info-section">
+        <h3>2. HOW THE SCOREBOARD WORKS</h3>
+        <ul>
+          <li><strong>Distance Points:</strong> Your score ticks up automatically as you drive — the faster your speed, the faster you score.</li>
+          <li><strong>Close Overtake (+50 PTS):</strong> Pass right next to a traffic car to trigger a <em>Crowd Cheer</em>, camera flashes, and boost the Crowd Hype meter.</li>
+          <li><strong>Gold Coins (+25 PTS &amp; +1 Coin):</strong> Grab coins on the road to boost score and unlock new cars in the Garage.</li>
+          <li><strong>CROWD WILD (2x Speed Score):</strong> Push Crowd Hype above <strong>75%</strong> to make spectators jump and double your distance scoring rate.</li>
+          <li><strong>Best Score &amp; Bank:</strong> Saved automatically to <code>save.json</code> via Python (or browser storage offline).</li>
+        </ul>
+      </div>
+
+      <button class="primary-btn" id="btn-got-it">GOT IT — BACK TO TRACK</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
